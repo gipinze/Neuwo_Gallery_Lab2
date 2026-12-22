@@ -1095,3 +1095,4 @@ h1.section-head__title { font-size: var(--neuwo-font-size-4xl); overflow-wrap: a
 /* 22 Dec 2026: the sticky bar of the detail view stays above the device switch */
 .detail__top { z-index: 20; }
 .detail__films, .detail__device { position: relative; z-index: 0; isolation: isolate; }
+.labs-link a { display: inline-block; }
